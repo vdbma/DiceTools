@@ -1,6 +1,11 @@
 [project]
 name = "dicetools"
 dynamic=["version"]
+description = "Rolls dice and produce compute probabilities!"
+readme = "README.md"
+authors = [
+    { name = "vdbma", email = "vandenbossche.marc@hotmail.com" }
+]
 requires-python = ">=3.10"
 dependencies = [
     "matplotlib>=3.10.9",
