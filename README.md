@@ -24,17 +24,10 @@ Set of tools for D&D dice actions !
 
 ## Installation
 
-Clone this repo with
-
-```
-$ git clone https://github.com/vdbma/DiceTools
-```
-
 Install with
 ```
-$ pip install -e .
+$ pip install dicetoolbox
 ```
-while in the repository directory (`-e` option will auto-update the package for your python environement when pulling newer versions).
 
 ## Usage
 
