@@ -1,7 +1,7 @@
 import numpy as np
 from numpy.testing import assert_array_almost_equal_nulp, assert_array_equal
 
-from DiceTools.main import (
+from dicetools.main import (
     avgDice,
     computeDice,
     computeDistribution,
