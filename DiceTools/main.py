@@ -227,7 +227,7 @@ def plotDistribution(res, dist, *, useMpl=False):
         except ModuleNotFoundError:
             print("Matplotlib not found, reverting to default.")
             return plotDistribution(res, dist, useMpl=False)
-        fig, ax = plt.subplots()
+        _fig, ax = plt.subplots()
         ax.plot(res, dist * 100, ".")
         ax.set_xlabel("Result")
         ax.set_ylabel("Probability (%)")
@@ -255,7 +255,7 @@ def plotDistributionComparison(res1, dist1, res2, dist2, *, useMpl=False):
         except ModuleNotFoundError:
             print("Matplotlib not found, reverting to default.")
             return plotDistribution(res1, dist1, res2, dist2, useMpl=False)
-        fig, ax = plt.subplots()
+        _fig, ax = plt.subplots()
         ax.plot(res1, dist1 * 100, ".", label="1")
         ax.plot(res2, dist2 * 100, ".", label="2")
 
@@ -264,7 +264,7 @@ def plotDistributionComparison(res1, dist1, res2, dist2, *, useMpl=False):
         ax.legend()
         plt.show()
     else:
-        all_res = list(set([*res1, *res2]))
+        all_res = list(set({*res1, *res2}))
         all_dist1 = [0] * len(all_res)
         all_dist2 = [0] * len(all_res)
 
