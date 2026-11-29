@@ -26,7 +26,7 @@ Set of tools for D&D dice actions !
 
 Install with
 ```
-$ pip install dicetoolbox
+$ pip install dicetxxls
 ```
 
 ## Usage
