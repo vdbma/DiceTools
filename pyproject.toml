@@ -1,5 +1,5 @@
 [project]
-name = "dicetools"
+name = "dicetxxls"
 dynamic=["version"]
 description = "Rolls dice and produce compute probabilities!"
 readme = "README.md"
