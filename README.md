@@ -1,4 +1,4 @@
-# DiceTools
+# DiceTxxls
 [![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&logoColor=white)](https://pre-commit.com/)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 
@@ -34,52 +34,52 @@ $ pip install dicetoolbox
 ### Compute the chance to succed a challenge
 
 ```
-$ dicetools -d [challenge rating] [bonus]
+$ dicetxxls -d [challenge rating] [bonus]
 ```
 
 **Examples**
 ```
-$ dicetools -d 18 5
+$ dicetxxls -d 18 5
 40 % chances to succed against a rating of 18 with a +5 bonus.
 ```
 ```
-$ dicetools -d 10 3
+$ dicetxxls -d 10 3
 70 % chances to succed against a rating of 10 with a +3 bonus.
 ```
 #### Roll with an advantage
 Use the `-A` option :
 ```
-$ dicetools -d 18 5 -A
+$ dicetxxls -d 18 5 -A
 64.00 % chances to succed against a rating of 18 with a +5 bonus with advantage.
 ```
 #### Roll with a disadvantage
 Use the `-D` option :
 ```
-$ dicetools -d 18 5 -D
+$ dicetxxls -d 18 5 -D
 16.00 % chances to succed against a rating of 18 with a +5 bonus with disadvantage.
 ```
 
 ### Compute the average of a complex roll
 ```
-$ dicetools -a [roll]
+$ dicetxxls -a [roll]
 ```
 *Note* you need to use quotes if there is a `-` in your roll.
 
 **Examples**
 ```
-$ dicetools -a "1d5 -1d7 +6"
+$ dicetxxls -a "1d5 -1d7 +6"
 Roll : 1d5  - 1d7  + 6
 Average : 5.0
 ```
 ```
-$ dicetools -a 1d20 + 7
+$ dicetxxls -a 1d20 + 7
 Roll : 1d20  +  7
 Average : 17.5
 ```
 
 ### Compute the full distribution of a complex roll
 ```
-$ dicetools -s [roll]
+$ dicetxxls -s [roll]
 ```
 *Note* you need to use quotes if there is a `-` in your roll.
 
@@ -87,7 +87,7 @@ You can use the `--mpl` option to have a matplotlib plot of the distribution ins
 
 **Examples**
 ```
-$ dicetools -s 2d6
+$ dicetxxls -s 2d6
 Roll : 2d6
 Average : 7.0
 Distribution :
@@ -106,7 +106,7 @@ Distribution :
 
 ### Compare two distribution
 ```
-$ dicetools -s [roll] -c [second roll]
+$ dicetxxls -s [roll] -c [second roll]
 ```
 *Note* you need to use quotes if there is a `-` in your roll.
 
@@ -116,18 +116,18 @@ The second roll distribution is printed in red.
 
 ### Roll a complex roll
 ```
-$ dicetools -r [roll]
+$ dicetxxls -r [roll]
 ```
 *Note* you need to use quotes if there is a `-` in your roll.
 
 **Examples**
 ```
-$ dicetools -r "1d5 -1d7 +6"
+$ dicetxxls -r "1d5 -1d7 +6"
 Roll : 1d5  - 1d7  + 6
 Result : 7 (4, 3)
 ```
 ```
-$ dicetools -r 1d20 + 7
+$ dicetxxls -r 1d20 + 7
 Roll : 1d20  +  7
 Result : 9 (2,)
 ```
@@ -135,7 +135,7 @@ Result : 9 (2,)
 ### Compute the expected number of rolls for a saving throw with bonus
 
 ```
-$ dicetools -w [bonus/malus]
+$ dicetxxls -w [bonus/malus]
 ```
 This computes the expectation value for a propability law :
 <img src="https://render.githubusercontent.com/render/math?math=P(X=n) = p(1-p)^{n-1}">
@@ -145,11 +145,11 @@ for which the expectation value is
 
 **Examples**
 ```
-$ dicetools -w -5
+$ dicetxxls -w -5
 For a saving throw with bonus -5, the expected number of rolls is 3.33
 ```
 ```
-$ dicetools -w 3
+$ dicetxxls -w 3
 For a saving throw with bonus +3, the expected number of rolls is 1.43
 ```
 
