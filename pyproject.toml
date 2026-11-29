@@ -15,6 +15,10 @@ dependencies = [
 requires = ["setuptools>=80", "setuptools-scm>=8"]
 build-backend = "setuptools.build_meta"
 
+[tool.vcs-versioning]
+version_scheme = "guess-next-dev"
+local_scheme = "no-local-version"
+
 [dependency-groups]
 dev = [
     "pytest>=9.2.0",
