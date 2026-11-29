@@ -21,8 +21,8 @@ jobs:
     needs: [build-lib]
     runs-on: ubuntu-latest
     environment:
-      name: dicetoolbox
-      url: https://pypi.org/p/dicetoolbox
+      name: dicetxxls
+      url: https://pypi.org/p/dicetxxls
     permissions:
       id-token: write
     steps:
